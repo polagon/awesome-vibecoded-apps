@@ -53,6 +53,7 @@ Vibe coding is an AI-assisted development approach [coined by Andrej Karpathy](h
 ## Web Apps
 
 - [Aldi Prices](https://github.com/jimlawruk/aldi-prices) - Track Aldi grocery product prices over time, all code by Copilot agent.
+- [Augea](https://augea.io) - Crypto exchange fee comparison with snapshot-backed data across 33 exchanges and 10 countries.
 - [Beatseek](https://beatseek.io) - A unified music search tool with advanced filtering across multiple streaming platforms.
 - [CarbScan](https://carbscan.ai) - AI-powered carb counting app to help manage diabetes and blood glucose levels.
 - [CareerCloud](https://careercloud.io) - AI resume builder that optimizes for ATS systems and matches job descriptions.
